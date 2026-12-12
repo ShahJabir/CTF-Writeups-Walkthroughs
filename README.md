@@ -22,7 +22,6 @@
 ![Author](https://img.shields.io/badge/Author-ShahJabir-00FF41?style=for-the-badge&logo=github&logoColor=black)
 ![Focus](https://img.shields.io/badge/Focus-CTF_Writeups_%26_Walkthroughs-1E1E2E?style=for-the-badge&labelColor=89B4FA&color=1E1E2E)
 ![Last Commit](https://img.shields.io/github/last-commit/ShahJabir/CTF-Writeups-Walkthroughs?style=for-the-badge&color=A6E3A1&labelColor=1E1E2E)
-![Repo Size](https://img.shields.io/github/repo-size/ShahJabir/CTF-Writeups-Walkthroughs?style=for-the-badge&color=F9E2AF&labelColor=1E1E2E)
 
 <br/>
 
@@ -117,9 +116,9 @@ flowchart LR
 <summary><b>📅 Competitions & Writeups Index (Click to toggle)</b></summary>
 <br/>
 
-| Year | CTF Event | Categories | Status | Directory |
-| :--- | :--- | :--- | :---: | :--- |
-| 2026 | [RUET CSE FEST 2K27 CTF (Online Preli)](./2026/RUET_CSE_FEST_2k27_CTF/) | `Web` `Pwn` `Rev` `Crypto` `Forensics` `OSINT` `Misc` `Hardware` `Mobile` | ✅ | `./2026/RUET_CSE_FEST_2k27_CTF/` |
+| Year | CTF Event                                                               | Categories                                                                | Status | Directory                        |
+| :--- | :---------------------------------------------------------------------- | :------------------------------------------------------------------------ | :----: | :------------------------------- |
+| 2026 | [RUET CSE FEST 2K27 CTF (Online Preli)](./2026/RUET_CSE_FEST_2k27_CTF/) | `Web` `Pwn` `Rev` `Crypto` `Forensics` `OSINT` `Misc` `Hardware` `Mobile` |   ✅   | `./2026/RUET_CSE_FEST_2k27_CTF/` |
 
 <!--
 Example row:
@@ -140,16 +139,16 @@ Example row:
 <summary><b>🧩 Click to explore CTF categories & techniques covered</b></summary>
 <br/>
 
-| Category | Core Topics & Attack Vectors |
-| :--- | :--- |
-| 🌐 **Web Exploitation** | SQL Injection, XSS, CSRF, SSRF, SSTI, XXE, IDOR, Auth/JWT Bypass, Deserialization, Prototype Pollution |
-| 💥 **Binary Exploitation (Pwn)** | Stack/Heap Overflow, Format String, ROP Chains, Ret2libc, Shellcoding, ASLR/NX/Canary Bypasses |
-| 🔍 **Reverse Engineering** | x86/x64 & ARM Disassembly, ELF/PE Analysis, Decompilation, Anti-Debug Bypass, Custom VM/Obfuscation |
-| 🔐 **Cryptography** | RSA Attacks (Wiener, Hastad, Common Modulus), AES/ECB/CBC Oracle, XOR, PRNG Cracking, Classical Ciphers |
-| 🕵️ **Forensics** | PCAP & Network Traffic, Memory Forensics, Steganography, File Carving, Disk & Log Analysis |
-| 🛡️ **Blue Team / DFIR** | Incident Response, SIEM/Log Hunting, Malware Triage, Threat Detection, Artifact Timeline |
-| 🔌 **Hardware & IoT** | Firmware Extraction, UART/JTAG/SPI, RF/SDR Signal Analysis, Embedded Exploitation |
-| 🛰️ **OSINT & Misc** | Metadata Extraction, Geolocation, Git/DNS Recon, Scripting Automation, Logic & Encoding Puzzles |
+| Category                         | Core Topics & Attack Vectors                                                                            |
+| :------------------------------- | :------------------------------------------------------------------------------------------------------ |
+| 🌐 **Web Exploitation**          | SQL Injection, XSS, CSRF, SSRF, SSTI, XXE, IDOR, Auth/JWT Bypass, Deserialization, Prototype Pollution  |
+| 💥 **Binary Exploitation (Pwn)** | Stack/Heap Overflow, Format String, ROP Chains, Ret2libc, Shellcoding, ASLR/NX/Canary Bypasses          |
+| 🔍 **Reverse Engineering**       | x86/x64 & ARM Disassembly, ELF/PE Analysis, Decompilation, Anti-Debug Bypass, Custom VM/Obfuscation     |
+| 🔐 **Cryptography**              | RSA Attacks (Wiener, Hastad, Common Modulus), AES/ECB/CBC Oracle, XOR, PRNG Cracking, Classical Ciphers |
+| 🕵️ **Forensics**                 | PCAP & Network Traffic, Memory Forensics, Steganography, File Carving, Disk & Log Analysis              |
+| 🛡️ **Blue Team / DFIR**          | Incident Response, SIEM/Log Hunting, Malware Triage, Threat Detection, Artifact Timeline                |
+| 🔌 **Hardware & IoT**            | Firmware Extraction, UART/JTAG/SPI, RF/SDR Signal Analysis, Embedded Exploitation                       |
+| 🛰️ **OSINT & Misc**              | Metadata Extraction, Geolocation, Git/DNS Recon, Scripting Automation, Logic & Encoding Puzzles         |
 
 </details>
 
@@ -165,16 +164,16 @@ Example row:
 <summary><b>🏟️ Click to explore CTF formats & competition types</b></summary>
 <br/>
 
-| Format | Description |
-| :--- | :--- |
-| 🧩 **Jeopardy** | Classic category-based challenges (Web, Pwn, Rev, Crypto, Forensics, OSINT, Misc) solved independently for points. |
-| ⚔️ **Attack-Defense (A/D)** | Teams defend and patch their own vulnerable services while writing exploits to capture flags from opponents in real time. |
-| 🔀 **Mixed (Hybrid)** | Combines Jeopardy-style tasks with live Attack-Defense, network pivoting, or multi-stage scenario phases. |
-| 👑 **King of the Hill (KotH)** | Competitive live-box battles where players race to compromise a target machine, claim ownership, and harden it against rivals. |
-| 🥾 **Boot2Root (Pentest Labs)** | Full-machine exploitation from initial reconnaissance and foothold to lateral movement and privilege escalation (`user.txt` / `root.txt`). |
-| 🛡️ **Blue Team / DFIR** | Defensive and incident response exercises focused on threat hunting, log/SIEM analysis, memory/disk forensics, and containment. |
-| 🔌 **Hardware & IoT CTFs** | Physical and embedded security challenges involving firmware reversing, UART/JTAG/SPI interfaces, and RF/SDR signals. |
-| 🔴🔵 **Red vs. Blue (Live Fire)** | Realistic adversarial simulations pairing offensive intrusion operations against active defensive monitoring and mitigation. |
+| Format                            | Description                                                                                                                                |
+| :-------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| 🧩 **Jeopardy**                   | Classic category-based challenges (Web, Pwn, Rev, Crypto, Forensics, OSINT, Misc) solved independently for points.                         |
+| ⚔️ **Attack-Defense (A/D)**       | Teams defend and patch their own vulnerable services while writing exploits to capture flags from opponents in real time.                  |
+| 🔀 **Mixed (Hybrid)**             | Combines Jeopardy-style tasks with live Attack-Defense, network pivoting, or multi-stage scenario phases.                                  |
+| 👑 **King of the Hill (KotH)**    | Competitive live-box battles where players race to compromise a target machine, claim ownership, and harden it against rivals.             |
+| 🥾 **Boot2Root (Pentest Labs)**   | Full-machine exploitation from initial reconnaissance and foothold to lateral movement and privilege escalation (`user.txt` / `root.txt`). |
+| 🛡️ **Blue Team / DFIR**           | Defensive and incident response exercises focused on threat hunting, log/SIEM analysis, memory/disk forensics, and containment.            |
+| 🔌 **Hardware & IoT CTFs**        | Physical and embedded security challenges involving firmware reversing, UART/JTAG/SPI interfaces, and RF/SDR signals.                      |
+| 🔴🔵 **Red vs. Blue (Live Fire)** | Realistic adversarial simulations pairing offensive intrusion operations against active defensive monitoring and mitigation.               |
 
 </details>
 
@@ -249,12 +248,15 @@ Example row:
 - **Points / Solves:** <Optional>
 
 ## 1. Challenge Overview
+
 Brief description, given files/endpoints, and objective.
 
 ## 2. Reconnaissance & Enumeration
+
 Initial inspection, behavior analysis, source/binary review, and key findings.
 
 ## 3. Vulnerability & Solution
+
 Root cause explanation and step-by-step exploitation path.
 
 ```python
@@ -262,6 +264,7 @@ Root cause explanation and step-by-step exploitation path.
 ```
 
 ## 4. Flag & Takeaways
+
 - **Flag:** `flag{...}`
 - **Key Takeaway:** Core concept or mitigation learned from this challenge.
 ````
@@ -270,12 +273,12 @@ Root cause explanation and step-by-step exploitation path.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-<div align="center">
-
 ```bash
 ┌──[taqi@ctf]─[~]
 └─$ echo "Hack · Learn · Document · Repeat"
 ```
+
+<div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-ShahJabir-181717?style=for-the-badge&logo=github)](https://github.com/ShahJabir)
 [![Top](https://img.shields.io/badge/Back_to_Top-↑-00FF41?style=for-the-badge)](#top)

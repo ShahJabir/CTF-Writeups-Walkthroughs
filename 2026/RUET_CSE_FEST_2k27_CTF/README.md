@@ -151,12 +151,12 @@ RUET_CSE_FEST_2k27_CTF/
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-<div align="center">
-
 ```bash
 ┌──[taqi@ctf]─[~/2026/RUET_CSE_FEST_2k27_CTF]
 └─$ echo "RUETCTF{...}"
 ```
+
+<div align="center">
 
 [![Main Repo](https://img.shields.io/badge/Back_to_Main_Repo-CTF_Writeups-181717?style=for-the-badge&logo=github)](../../README.md)
 [![Top](https://img.shields.io/badge/Back_to_Top-↑-00FF41?style=for-the-badge)](#top)

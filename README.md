@@ -119,7 +119,7 @@ flowchart LR
 
 | Year | CTF Event | Categories | Status | Directory |
 | :--- | :--- | :--- | :---: | :--- |
-| 2026 | *Upcoming Event* | `Web` `Pwn` `Rev` `Crypto` | ⏳ | `./` |
+| 2026 | [RUET CSE FEST 2K27 CTF (Online Preli)](./2026/RUET_CSE_FEST_2k27_CTF/) | `Web` `Pwn` `Rev` `Crypto` `Forensics` `OSINT` `Misc` `Hardware` `Mobile` | ✅ | `./2026/RUET_CSE_FEST_2k27_CTF/` |
 
 <!--
 Example row:

@@ -14,7 +14,9 @@
 > *Also, somewhere else to a Dead End another Key is lost.*  
 > *If you fall for the current trap, then you are done for.*
 
-We are given a single JPEG image: `challenge.jpg` (`1254x1254`, `237 kB`).
+We are given a single JPEG image: [`challenge.jpg`](./challenge.jpg) (`1254x1254`, `237 kB`).
+
+![challenge.jpg](./challenge.jpg)
 
 The challenge description hints at three core ideas:
 1. **"Silence can speak when the Secret is Default"** → Points toward **SilentEye** steganography with its default passphrase.

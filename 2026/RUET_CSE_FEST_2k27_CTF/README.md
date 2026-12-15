@@ -143,6 +143,7 @@ RUET_CSE_FEST_2k27_CTF/
 ├── OSINT/          # (as writeups are added)
 ├── misc/
 │   └── pindrop-silence/
+│       ├── challenge.jpg
 │       └── README.md
 ├── hardware/       # (as writeups are added)
 ├── Mobile/         # (as writeups are added)

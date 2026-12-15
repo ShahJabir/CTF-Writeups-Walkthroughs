@@ -109,7 +109,7 @@ rulebook: ./docs/RUET_CSE_Fest_2k27_CTF_Rulebook.md
 | 🕵️ **Forensics** | _In Progress_ |   📝   | `./forensics/` |
 | 🔌 **Hardware**  | _In Progress_ |   📝   | `./hardware/`  |
 | 🛰️ **OSINT**     | _In Progress_ |   📝   | `./OSINT/`     |
-| 🧩 **Misc**      | _In Progress_ |   📝   | `./Misc/`      |
+| 🧩 **Misc**      | Pindrop Silence | ✅ Solved | [Walkthrough](./misc/pindrop-silence/README.md) |
 | 📱 **Mobile**    | _In Progress_ |   📝   | `./mobile/`    |
 
 <!--
@@ -141,7 +141,9 @@ RUET_CSE_FEST_2k27_CTF/
 ├── crypto/         # (as writeups are added)
 ├── forensics/      # (as writeups are added)
 ├── OSINT/          # (as writeups are added)
-├── Misc/           # (as writeups are added)
+├── misc/
+│   └── pindrop-silence/
+│       └── README.md
 ├── hardware/       # (as writeups are added)
 ├── Mobile/         # (as writeups are added)
 └── README.md

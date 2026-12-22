@@ -54,8 +54,11 @@ organizer    : Google Developer Groups On Campus RVCE (GDG RVCE)
 date         : 20 December 2026 (04:30 UTC – 16:30 UTC)
 format       : Jeopardy-style (Online Qualifiers)
 ctftime      : https://ctftime.org/event/3543
-flag_format  : sherlockdgdg{...}
+flag_format  : sherlockdgdg{...} / sherlockd{...}gdg
+writeups     : 37 challenges across 10 categories
 ```
+
+> **Note:** Additional English summaries and translations beyond the 4 original writeups (with `solve.py` / `result.png`) are adapted with credit from [dianokor/write-up](https://github.com/dianokor/write-up/tree/master/2026/sherlockd_quals).
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
@@ -63,18 +66,132 @@ flag_format  : sherlockdgdg{...}
 
 #### `~$ cat writeups_index.md`
 
-### 📝 Writeups Index
+### 📝 Writeups Index (37 Challenges)
 
 <details open>
-<summary><b>🗂️ Challenge Writeups by Category (Click to toggle)</b></summary>
+<summary><b>🌐 Web Exploitation (6)</b></summary>
 <br/>
 
-| Category | Challenge | Status | Writeup |
-| :--- | :--- | :---: | :--- |
-| 🔍 **Reverse** | Deleted But Not Gone | ✅ Solved | [Walkthrough](./Reverse/Deleted%20But%20Not%20Gone/README.md) |
-| 🔍 **Reverse** | The Engineer's Last Testament | ✅ Solved | [Walkthrough](./Reverse/The%20Engineer's%20Last%20Testament/README.md) |
-| 🔍 **Reverse** | The Fourth Clock | ✅ Solved | [Walkthrough](./Reverse/The%20Fourth%20Clock/README.md) |
-| 👁️ **Computer Vision** | Deduction From the Noise | ✅ Solved | [Walkthrough](./Computer%20Vision/Deduction%20From%20the%20Noise/README.md) |
+| Challenge | Points | Writeup |
+| :--- | :---: | :--- |
+| The Game is A Foot ! | 50 | [Walkthrough](./Web%20Exploitation/The%20Game%20is%20A%20Foot/README.md) |
+| The Case of the Silent Witness | 100 | [Walkthrough](./Web%20Exploitation/The%20Case%20of%20the%20Silent%20Witness/README.md) |
+| The Ledger of Unsent Invoices | 100 | [Walkthrough](./Web%20Exploitation/The%20Ledger%20of%20Unsent%20Invoices/README.md) |
+| The Adventure of the Three Desks | 50 | [Walkthrough](./Web%20Exploitation/The%20Adventure%20of%20the%20Three%20Desks/README.md) |
+| The Adventure of the Crooked Clock-Marks | 50 | [Walkthrough](./Web%20Exploitation/The%20Adventure%20of%20the%20Crooked%20Clock-Marks/README.md) |
+| The Napoleon of Crime | 474 | [Walkthrough](./Web%20Exploitation/The%20Napoleon%20of%20Crime/README.md) |
+
+</details>
+
+<details open>
+<summary><b>🔍 Reverse Engineering (5)</b></summary>
+<br/>
+
+| Challenge | Points | Writeup |
+| :--- | :---: | :--- |
+| Deleted But Not Gone | 50 | [Walkthrough](./Reverse/Deleted%20But%20Not%20Gone/README.md) |
+| The Engineer's Last Testament | 50 | [Walkthrough](./Reverse/The%20Engineer's%20Last%20Testament/README.md) |
+| The Dancing Men | 50 | [Walkthrough](./Reverse/The%20Dancing%20Men/README.md) |
+| The Fourth Clock | 100 | [Walkthrough](./Reverse/The%20Fourth%20Clock/README.md) |
+| The Vault of the Loom | 50 | [Walkthrough](./Reverse/The%20Vault%20of%20the%20Loom/README.md) |
+
+</details>
+
+<details>
+<summary><b>🔐 Cryptography (5)</b></summary>
+<br/>
+
+| Challenge | Points | Writeup |
+| :--- | :---: | :--- |
+| A Choir of Glass | 100 | [Walkthrough](./Cryptography/A%20Choir%20of%20Glass/README.md) |
+| Deadletter | 100 | [Walkthrough](./Cryptography/Deadletter/README.md) |
+| The Crooked Meridian | 100 | [Walkthrough](./Cryptography/The%20Crooked%20Meridian/README.md) |
+| The Peppercorn Permutation | 50 | [Walkthrough](./Cryptography/The%20Peppercorn%20Permutation/README.md) |
+| The Valley of Fear | 100 | [Walkthrough](./Cryptography/The%20Valley%20of%20Fear/README.md) |
+
+</details>
+
+<details>
+<summary><b>🕵️ Forensics (5)</b></summary>
+<br/>
+
+| Challenge | Points | Writeup |
+| :--- | :---: | :--- |
+| Four Way Split | 344 | [Walkthrough](./Forensics/Four%20Way%20Split/README.md) |
+| Palimpsest | 100 | [Walkthrough](./Forensics/Palimpsest/README.md) |
+| The Photograph at 221 B | 50 | [Walkthrough](./Forensics/The%20Photograph%20at%20221%20B/README.md) |
+| The Withdrawn Enclosure | 50 | [Walkthrough](./Forensics/The%20Withdrawn%20Enclosure/README.md) |
+| Ticketmaster | 50 | [Walkthrough](./Forensics/Ticketmaster/README.md) |
+
+</details>
+
+<details>
+<summary><b>🧩 Miscellaneous (3)</b></summary>
+<br/>
+
+| Challenge | Points | Writeup |
+| :--- | :---: | :--- |
+| The Hollow Loom | 392 | [Walkthrough](./Miscellaneous/The%20Hollow%20Loom/README.md) |
+| The Musgrave Ritual | 150 | [Walkthrough](./Miscellaneous/The%20Musgrave%20Ritual/README.md) |
+| The Resurfaced Case | 75 | [Walkthrough](./Miscellaneous/The%20Resurfaced%20Case/README.md) |
+
+</details>
+
+<details>
+<summary><b>🛰️ OSINT (6)</b></summary>
+<br/>
+
+| Challenge | Points | Writeup |
+| :--- | :---: | :--- |
+| Insanity Check | 50 | [Walkthrough](./OSINT/Insanity%20Check/README.md) |
+| Sanity Check | 100 | [Walkthrough](./OSINT/Sanity%20Check/README.md) |
+| The Doctor's Confession | 50 | [Walkthrough](./OSINT/The%20Doctor's%20Confession/README.md) |
+| The Quiet Correspondent | 100 | [Walkthrough](./OSINT/The%20Quiet%20Correspondent/README.md) |
+| The Reichenbach Heist | 75 | [Walkthrough](./OSINT/The%20Reichenbach%20Heist/README.md) |
+| The Strip of Many Colours | 50 | [Walkthrough](./OSINT/The%20Strip%20of%20Many%20Colours/README.md) |
+
+</details>
+
+<details>
+<summary><b>👁️ Computer Vision (3)</b></summary>
+<br/>
+
+| Challenge | Points | Writeup |
+| :--- | :---: | :--- |
+| Deduction From the Noise | 50 | [Walkthrough](./Computer%20Vision/Deduction%20From%20the%20Noise/README.md) |
+| The Photograph That Lies | 50 | [Walkthrough](./Computer%20Vision/The%20Photograph%20That%20Lies/README.md) |
+| The Visual Labyrinth | 100 | [Walkthrough](./Computer%20Vision/The%20Visual%20Labyrinth/README.md) |
+
+</details>
+
+<details>
+<summary><b>🖼️ Steganography (1)</b></summary>
+<br/>
+
+| Challenge | Points | Writeup |
+| :--- | :---: | :--- |
+| The Seventh Bearing | 100 | [Walkthrough](./Steganography/The%20Seventh%20Bearing/README.md) |
+
+</details>
+
+<details>
+<summary><b>🎻 Baker Street (2)</b></summary>
+<br/>
+
+| Challenge | Points | Writeup |
+| :--- | :---: | :--- |
+| The Silent Porter | 100 | [Walkthrough](./Baker%20Street/The%20Silent%20Porter/README.md) |
+| A Carol in Brass | 100 | [Walkthrough](./Baker%20Street/A%20Carol%20in%20Brass/README.md) |
+
+</details>
+
+<details>
+<summary><b>☎️ Morrow Street (1)</b></summary>
+<br/>
+
+| Challenge | Points | Writeup |
+| :--- | :---: | :--- |
+| After the Tone | 75 | [Walkthrough](./Morrow%20Street/After%20the%20Tone/README.md) |
 
 </details>
 
@@ -82,7 +199,7 @@ flag_format  : sherlockdgdg{...}
 
 <a id="structure"></a>
 
-#### `~$ tree -L 3 ./`
+#### `~$ tree -L 2 ./`
 
 ### 📁 Directory Structure
 
@@ -92,20 +209,16 @@ flag_format  : sherlockdgdg{...}
 
 ```text
 sherlockd/
-├── Computer Vision/
-│   └── Deduction From the Noise/
-│       ├── README.md
-│       ├── result.png
-│       └── solve.py
-├── Reverse/
-│   ├── Deleted But Not Gone/
-│   │   └── README.md
-│   ├── The Engineer's Last Testament/
-│   │   ├── README.md
-│   │   └── solve.py
-│   └── The Fourth Clock/
-│       ├── README.md
-│       └── solve.py
+├── Baker Street/        (2 challenges)
+├── Computer Vision/     (3 challenges — includes Deduction From the Noise result.png & solve.py)
+├── Cryptography/        (5 challenges)
+├── Forensics/           (5 challenges)
+├── Miscellaneous/       (3 challenges)
+├── Morrow Street/       (1 challenge)
+├── OSINT/               (6 challenges)
+├── Reverse/             (5 challenges — includes solve.py scripts)
+├── Steganography/       (1 challenge)
+├── Web Exploitation/    (6 challenges)
 └── README.md
 ```
 

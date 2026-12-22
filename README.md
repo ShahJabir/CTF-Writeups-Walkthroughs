@@ -119,7 +119,7 @@ flowchart LR
 | Year | CTF Event                                                               | Categories                                                                | Status | Directory                        |
 | :--- | :---------------------------------------------------------------------- | :------------------------------------------------------------------------ | :----: | :------------------------------- |
 | 2026 | [RUET CSE FEST 2K27 CTF (Online Preli)](./2026/RUET_CSE_FEST_2k27_CTF/) | `Web` `Pwn` `Rev` `Crypto` `Forensics` `OSINT` `Misc` `Hardware` `Mobile` |   ✅   | `./2026/RUET_CSE_FEST_2k27_CTF/` |
-| 2026 | [Sherlock'd CTF 2026 Qualifiers](./2026/sherlockd/)                     | `Rev` `Computer Vision`                                                   |   ✅   | `./2026/sherlockd/`              |
+| 2026 | [Sherlock'd CTF 2026 Qualifiers](./2026/sherlockd/)                     | `Web` `Rev` `Crypto` `Forensics` `OSINT` `Misc` `CV` `Stego` `Baker St` `Morrow St` |   ✅   | `./2026/sherlockd/`              |
 
 <!--
 Example row:

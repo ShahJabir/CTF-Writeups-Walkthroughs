@@ -105,8 +105,8 @@ rulebook: ./docs/RUET_CSE_Fest_2k27_CTF_Rulebook.md
 | 🌐 **Web**       | _In Progress_ |   📝   | `./web/`       |
 | 💻 **Pwn**       | _In Progress_ |   📝   | `./pwn`        |
 | 🔍 **Reverse**   | _In Progress_ |   📝   | `./reverse/`   |
-| 🔐 **Crypto**    | _In Progress_ |   📝   | `./crypto/`    |
-| 🕵️ **Forensics** | _In Progress_ |   📝   | `./forensics/` |
+| 🔐 **Crypto**    | Obsidian Pentad | ✅ Solved | [Walkthrough](./crypto/obsidian-pentad/README.md) |
+| 🕵️ **Forensics** | Forensic 00 – Forensic 10 (11 Challenges) | ✅ Solved | [Walkthroughs](./forensics/README.md) |
 | 🔌 **Hardware**  | _In Progress_ |   📝   | `./hardware/`  |
 | 🛰️ **OSINT**     | _In Progress_ |   📝   | `./OSINT/`     |
 | 🧩 **Misc**      | Pindrop Silence | ✅ Solved | [Walkthrough](./misc/pindrop-silence/README.md) |
@@ -138,8 +138,12 @@ RUET_CSE_FEST_2k27_CTF/
 ├── web/
 ├── pwn/            # (as writeups are added)
 ├── reverse/        # (as writeups are added)
-├── crypto/         # (as writeups are added)
-├── forensics/      # (as writeups are added)
+├── crypto/
+│   └── obsidian-pentad/
+│       └── README.md
+├── forensics/
+│   ├── images/         (image 7.png .. image 48.png, 42 images)
+│   └── README.md
 ├── OSINT/          # (as writeups are added)
 ├── misc/
 │   └── pindrop-silence/
